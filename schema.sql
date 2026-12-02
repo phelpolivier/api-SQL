@@ -12,7 +12,7 @@ CREATE TABLE IF NOT EXISTS usuarios (
 
 -- Inserções de exemplo
 INSERT INTO usuarios (nome, email) VALUES
-('Phelipe Estevam', 'phelipeestevam@gmail.com'),
-('Julia Ingrid', 'ingjul@outlook.com'),
-('Josemar Ricardo Santos', 'jg_gameplais@gmail.com')
+('Phelipe Estevam', 'phlpOlvr007@gmail.com'),
+('Maria Oliveira', 'maria@gmail.com'),
+('Jacinto Leite', 'jllavoisier@gmail.com')
 ON DUPLICATE KEY UPDATE nome = VALUES(nome);
